@@ -1,4 +1,6 @@
-print("Hello world!")
-print("My name is Nakul Prajapati")
-print("A new version is available.")
-print("This is Nakul Prajapati son of Banka Prajapati")
+def sum(a,b):
+    c=a+b
+    return c
+
+addition=sum(78,34)
+print(addition,"is the sum of the two numbers.")
